@@ -1,0 +1,62 @@
+[
+  {
+    "nombre": "Real Madrid",
+    "ciudad": "Madrid",
+    "pais": "España",
+    "estadio": "Santiago Bernabéu",
+    "fundacion": 1902,
+    "titulos_liga": 36,
+    "entrenador": "Carlo Ancelotti",
+    "color_primario": "Blanco",
+    "descripcion": "El club con más títulos de Champions League.",
+    "logo": "real_madrid.png"
+  },
+  {
+    "nombre": "Manchester City",
+    "ciudad": "Manchester",
+    "pais": "Inglaterra",
+    "estadio": "Etihad Stadium",
+    "fundacion": 1880,
+    "titulos_liga": 10,
+    "entrenador": "Pep Guardiola",
+    "color_primario": "Celeste",
+    "descripcion": "Actual potencia del fútbol inglés y europeo.",
+    "logo": "man_city.png"
+  },
+  {
+    "nombre": "FC Barcelona",
+    "ciudad": "Barcelona",
+    "pais": "España",
+    "estadio": "Spotify Camp Nou",
+    "fundacion": 1899,
+    "titulos_liga": 27,
+    "entrenador": "Hansi Flick",
+    "color_primario": "Azulgrana",
+    "descripcion": "Conocido por su estilo de juego de posesión.",
+    "logo": "barca.png"
+  },
+  {
+    "nombre": "Liverpool FC",
+    "ciudad": "Liverpool",
+    "pais": "Inglaterra",
+    "estadio": "Anfield",
+    "fundacion": 1892,
+    "titulos_liga": 19,
+    "entrenador": "Arne Slot",
+    "color_primario": "Rojo",
+    "descripcion": "Uno de los clubes más históricos de la Premier.",
+    "logo": "liverpool.png"
+  },
+  {
+    "nombre": "Bayern Munich",
+    "ciudad": "Múnich",
+    "pais": "Alemania",
+    "estadio": "Allianz Arena",
+    "fundacion": 1900,
+    "titulos_liga": 33,
+    "entrenador": "Vincent Kompany",
+    "color_primario": "Rojo",
+    "descripcion": "El gigante de Baviera y dominador de la Bundesliga.",
+    "logo": "bayern.png"
+  }
+]
